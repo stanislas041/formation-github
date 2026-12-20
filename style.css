@@ -5,87 +5,176 @@
     box-sizing: border-box;
 }
 
-body {
-    background: #101827;
-    color: white;
-    font-family: Arial, sans-serif;
+html {
+    scroll-behavior: smooth;
 }
 
+body {
+    background: #080808;
+    color: #f5f5f5;
+    font-family: Arial, sans-serif;
+    overflow-x: hidden;
+}
+
+/* Navigation */
 header {
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 25px 8%;
-    background: #172337;
+    background: rgba(0, 0, 0, 0.95);
+    border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+    position: relative;
+    z-index: 10;
 }
 
 header h2 {
-    color: gold;
+    color: #D4AF37;
+    letter-spacing: 3px;
 }
 
 nav a {
     color: white;
     text-decoration: none;
     margin-left: 20px;
+    transition: 0.3s;
 }
 
 nav a:hover {
-    color: gold;
+    color: #D4AF37;
 }
 
+/* Accueil */
 .hero {
     text-align: center;
-    padding: 120px 20px;
+    padding: 140px 20px;
+    position: relative;
 }
 
 .intro {
-    color: gold;
-    letter-spacing: 3px;
+    color: #D4AF37;
+    letter-spacing: 4px;
+    font-size: 13px;
 }
 
 .hero h1 {
-    font-size: 45px;
+    font-size: 48px;
     margin: 25px 0;
 }
 
 .hero h1 span {
-    color: gold;
+    color: #D4AF37;
+    text-shadow: 0 0 20px rgba(212, 175, 55, 0.4);
 }
 
 .hero p {
     margin-bottom: 25px;
+    color: #cccccc;
 }
 
 .button {
     display: inline-block;
-    background: gold;
-    color: #101827;
-    padding: 15px 25px;
-    border-radius: 8px;
+    background: #D4AF37;
+    color: #080808;
+    padding: 15px 28px;
+    border-radius: 5px;
     text-decoration: none;
     font-weight: bold;
+    transition: 0.3s;
 }
 
+.button:hover {
+    background: #fff0b0;
+    transform: translateY(-4px);
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.4);
+}
+
+/* Sections */
 section:not(.hero) {
-    padding: 60px 8%;
+    padding: 70px 8%;
     text-align: center;
 }
 
 section h2 {
-    color: gold;
+    color: #D4AF37;
     margin-bottom: 25px;
 }
 
 .project {
-    background: #172337;
-    padding: 30px;
+    background: #111111;
+    border: 1px solid rgba(212, 175, 55, 0.35);
+    padding: 35px;
     border-radius: 12px;
     max-width: 500px;
     margin: auto;
+    transition: 0.3s;
 }
 
+.project:hover {
+    transform: translateY(-6px);
+    border-color: #D4AF37;
+    box-shadow: 0 0 25px rgba(212, 175, 55, 0.15);
+}
+
+/* Pied de page */
 footer {
     text-align: center;
     padding: 25px;
-    background: #172337;
+    background: #111111;
+    border-top: 1px solid rgba(212, 175, 55, 0.25);
+    color: #aaaaaa;
+}
+
+/* Petites particules dorées */
+.sparkles {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.sparkle {
+    position: absolute;
+    bottom: -20px;
+    width: 3px;
+    height: 3px;
+    border-radius: 50%;
+    background: #FFD700;
+    box-shadow: 0 0 8px #FFD700, 0 0 15px #D4AF37;
+    animation: sparkleFloat linear infinite;
+}
+
+@keyframes sparkleFloat {
+    0% {
+        transform: translateY(0) scale(0.4);
+        opacity: 0;
+    }
+    20% {
+        opacity: 0.8;
+    }
+    80% {
+        opacity: 0.7;
+    }
+    100% {
+        transform: translateY(-100vh) scale(1.2);
+        opacity: 0;
+    }
+}
+
+/* Téléphones */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
 }
