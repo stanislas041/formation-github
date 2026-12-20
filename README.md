@@ -3,7 +3,7 @@
 Bienvenue dans mon premier projet !
 
 ## À propos
-Je suis débutant et j'apprends à utiliser GitHub.
+Je suis débutant et j'apprends à utiliser GitHub.Je continue ma formation au développement web avec GitHub.
 
 ## Mes objectifs
 - Apprendre Git
