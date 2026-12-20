@@ -1,16 +1,91 @@
 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 body {
-    background-color: #101827;
+    background: #101827;
     color: white;
     font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: #172337;
+}
+
+header h2 {
+    color: gold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: gold;
+}
+
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.intro {
+    color: gold;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin: 25px 0;
+}
+
+.hero h1 span {
+    color: gold;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+.button {
+    display: inline-block;
+    background: gold;
+    color: #101827;
+    padding: 15px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section:not(.hero) {
+    padding: 60px 8%;
     text-align: center;
 }
 
-h1 {
+section h2 {
     color: gold;
-    font-size: 40px;
+    margin-bottom: 25px;
 }
 
-p {
-    font-size: 20px;
+.project {
+    background: #172337;
+    padding: 30px;
+    border-radius: 12px;
+    max-width: 500px;
+    margin: auto;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #172337;
 }
